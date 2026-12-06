@@ -1,74 +1,8 @@
 {
-  "crypto": {
-    "B9sVeu4rJU12oUrUtzjc6BSNuEXdfvurZkdcaTVkP2LY": {
-      "chain": "solana",
-      "balance": 0.00105768,
-      "note": "",
-      "kind": "mnemonic",
-      "secret": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
-      "repo": "bytesbay/web3-token",
-      "path": ".env",
-      "index": 0,
-      "is_new": true,
-      "idle_days": 0.12217750860033212,
-      "abandoned": false
-    },
-    "4KFfjB21m9Zn1Dn3JdYDs6fULqB2fkmgmnaUPQG9fHW7": {
-      "chain": "solana",
-      "balance": 0.001058273,
-      "note": "",
-      "kind": "hex",
-      "secret": "59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d",
-      "repo": "graphprotocol/local-network",
-      "path": ".env",
-      "index": 0,
-      "is_new": true,
-      "idle_days": 9.916589121735758,
-      "abandoned": false
-    },
-    "0x428E1F16e7f8281aA9333Bb35BC4b4326C741E9C": {
-      "chain": "evm:eth",
-      "balance": 1e-17,
-      "note": "",
-      "kind": "mnemonic",
-      "secret": "engine fresh amused flash piano eight ranch soft fancy cross twist menu",
-      "repo": "SwizzSamuel/GFD-Token",
-      "path": ".env",
-      "index": 0,
-      "is_new": true,
-      "idle_days": null,
-      "abandoned": true
-    }
-  },
+  "crypto": {},
   "swept": {},
   "db": {},
   "aws": {},
-  "api": {
-    "765f917167854780803bdb2fab03d608": {
-      "name": "infura",
-      "cat": "api",
-      "check": true,
-      "repo": "Devilla/eth-arbitrage-2",
-      "path": ".env",
-      "detail": "OK ok"
-    }
-  },
-  "detected": {
-    "postgresql://user:password@host:5432/npubcash": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "cashubtc/npubcash-server",
-      "path": "example.env",
-      "detail": "ERR OperationalError: could not translate host name \"host\" to address: Temporary failure in "
-    },
-    "mongodb://localhost:27017/dex-builder": {
-      "name": "db_mongo",
-      "cat": "db",
-      "check": true,
-      "repo": "KOSASIH/Blockchain-Nexus",
-      "path": "dex-builder/.env",
-      "detail": "ERR ServerSelectionTimeoutError: localhost:27017: [Errno 111] Connection refused (configured timeouts: "
-    }
-  }
+  "api": {},
+  "detected": {}
 }
