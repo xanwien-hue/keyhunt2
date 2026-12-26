@@ -3,200 +3,63 @@
   "swept": {},
   "db": {},
   "aws": {},
-  "api": {
-    "AIzaSyA_5-fcCihRyNZvfl6S5wm420SnuvijQT0": {
-      "name": "google",
-      "cat": "api",
-      "check": true,
-      "repo": "slapglif/Sifu",
-      "path": ".env",
-      "detail": "OK ok"
-    },
-    "AIzaSyCGXDFH4ZuXHD57bIo9t8a6HacWBGHhSuo": {
-      "name": "google",
-      "cat": "api",
-      "check": true,
-      "repo": "thamarai-guna/Post-Discharge-AI-Assistant",
-      "path": ".env",
-      "detail": "OK ok"
-    },
-    "AIzaSyB5K03NQmrg38rla3Dh1sNLJ_wvCh2bYHU": {
-      "name": "google",
-      "cat": "api",
-      "check": true,
-      "repo": "abhishekkumar62000/ResumeXpert-Analyst.AI",
-      "path": ".env",
-      "detail": "OK ok"
-    },
-    "AIzaSyD2wIxpYCuNI0Zjt8kChs2hLTS5abVQfRQ": {
-      "name": "google",
-      "cat": "api",
-      "check": true,
-      "repo": "Armor-test/brokencrystals_new",
-      "path": ".env",
-      "detail": "OK ok"
-    },
-    "AIzaSyBG1kSs7Qbn7vCTJchuLzrrBm3lca8DYNU": {
-      "name": "google",
-      "cat": "api",
-      "check": true,
-      "repo": "sdiv0503/AI-powered-Career-Journal",
-      "path": ".env",
-      "detail": "OK ok"
-    },
-    "AIzaSyDe9PcYT1EB2-p4uumsQ4hx2jOVM61Hrow": {
-      "name": "google",
-      "cat": "api",
-      "check": true,
-      "repo": "sudanva21/Career-Advisor-SIH",
-      "path": ".env",
-      "detail": "OK ok"
-    }
-  },
+  "api": {},
   "detected": {
+    "-----BEGIN RSA PRIVATE KEY-----": {
+      "name": "ssh_key",
+      "cat": "other",
+      "check": false,
+      "repo": "raptor7197/web-application-sec-project",
+      "path": "backend/seeded-secret.env",
+      "detail": ""
+    },
+    "postgresql://postgres:password@localhost:5432/ogcapi": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "camptocamp/oapi-poc",
+      "path": ".env",
+      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
+    },
+    "postgresql://postgres:sekrit@localhost:5432": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "unisonweb/cloud-api",
+      "path": "cloud.env",
+      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
+    },
+    "postgres://postgres:postgres@localhost:5432/tournament": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "drmodun/tournament-app",
+      "path": ".env",
+      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
+    },
     "redis://localhost:6379": {
       "name": "db_redis",
       "cat": "db",
       "check": true,
-      "repo": "smirk-dev/VideoCraft",
-      "path": ".env",
+      "repo": "unisonweb/cloud-api",
+      "path": "cloud.env",
       "detail": "ERR ConnectionError: Error 111 connecting to localhost:6379. Connection refused."
     },
-    "redis://linto-platform-services-broker-service-broker-1:6379": {
-      "name": "db_redis",
-      "cat": "db",
-      "check": true,
-      "repo": "linto-ai/linto-platform-nlp-keyword-extraction",
-      "path": ".env",
-      "detail": "ERR ConnectionError: Error -3 connecting to linto-platform-services-broker-service-broker-1"
-    },
-    "postgresql://vectorlens:vectorlens_password@postgres:5432/vectorlens": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "mohsensalare/VectorLens",
-      "path": ".env",
-      "detail": "ERR OperationalError: could not translate host name \"postgres\" to address: Temporary failure"
-    },
-    "postgresql://postgres:dfnks.irfheaei;vnc.nvdfighnsnfncxvisruhn@pg-rw.pg.svc.cluster.local:5432/postgres": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "Bionic-AI-Solutions/AgenticMultimodalRAG",
-      "path": ".env",
-      "detail": "ERR OperationalError: could not translate host name \"pg-rw.pg.svc.cluster.local\" to address:"
-    },
-    "redis://:fedfina_staging_redis_password_secure@redis-simple.redis-new.svc.cluster.local:6379/0": {
-      "name": "db_redis",
-      "cat": "db",
-      "check": true,
-      "repo": "Bionic-AI-Solutions/AgenticMultimodalRAG",
-      "path": ".env",
-      "detail": "ERR ConnectionError: Error -3 connecting to redis-simple.redis-new.svc.cluster.local:6379. "
-    },
-    "postgresql://postgres:postgres@postgres:5432/learnrag": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "AITrekker/LearnRAG",
-      "path": ".env",
-      "detail": "ERR OperationalError: could not translate host name \"postgres\" to address: Temporary failure"
-    },
-    "postgres://username:password@localhost:5432/mydatabase": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "kubecub/github-label-syncer",
-      "path": ".env",
-      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
-    },
-    "mysql://username:password@tcp(localhost:3306)/mydatabase": {
-      "name": "db_mysql",
-      "cat": "db",
-      "check": true,
-      "repo": "kubecub/github-label-syncer",
-      "path": ".env",
-      "detail": "ERR ValueError: Port could not be cast to integer value as '3306)'"
-    },
-    "redis://localhost:6379/0": {
-      "name": "db_redis",
-      "cat": "db",
-      "check": true,
-      "repo": "kubecub/github-label-syncer",
-      "path": ".env",
-      "detail": "ERR ConnectionError: Error 111 connecting to localhost:6379. Connection refused."
-    },
-    "mysql://root:930309@localhost:3306/AmbuSmart": {
-      "name": "db_mysql",
-      "cat": "db",
-      "check": true,
-      "repo": "Meowki/AmbuSmart",
-      "path": ".env",
-      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on 'localhost' ([Errno 111] Conn"
-    },
-    "postgresql://postgres:Akash@1234@sudanva@db.tyymopgkofdscyyghvyp.supabase.co:5432/postgres": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "sudanva21/Career-Advisor-SIH",
-      "path": ".env",
-      "detail": "ERR OperationalError: could not translate host name \"1234@sudanva@db.tyymopgkofdscyyghvyp.su"
-    },
-    "postgresql://USER:PASSWORD@HOST:5432/postgres": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "sudanva21/Career-Advisor-SIH",
-      "path": ".env",
-      "detail": "ERR OperationalError: could not translate host name \"HOST\" to address: Temporary failure in "
-    },
-    "postgresql://postgres:Akash%401234@db.tyymopgkofdscyyghvyp.supabase.co:5432/postgres": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "sudanva21/Career-Advisor-SIH",
-      "path": ".env",
-      "detail": "ERR OperationalError: could not translate host name \"db.tyymopgkofdscyyghvyp.supabase.co\" to"
-    },
-    "mongodb+srv://ghassenbenmahmoud6:Aa123456%26.@escluster.kgu1x.mongodb.net/?retryWrites=true&w=majority&appName=ESCluster": {
+    "mongodb+srv://MaciasDB:sNW8Lnq7LwL0NIxq@clustermacias.wqqvq.mongodb.net/Ramon_TI81?retryWrites=true&w=majority": {
       "name": "db_mongo",
       "cat": "db",
       "check": true,
-      "repo": "medoussemaboussida/Full-Stack-JS-Project",
+      "repo": "JonayUT/urfuture",
       "path": ".env",
-      "detail": "ERR ConfigurationError: The DNS query name does not exist: _mongodb._tcp.escluster.kgu1x.mongo"
+      "detail": "ERR ConfigurationError: The DNS query name does not exist: _mongodb._tcp.clustermacias.wqqvq.m"
     },
-    "mongodb+srv://user:dilemmai@cluster0.0r8l7nq.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0": {
+    "mongodb://localhost:27017": {
       "name": "db_mongo",
       "cat": "db",
       "check": true,
-      "repo": "theswerd/dilemmAI",
-      "path": ".env",
-      "detail": "ERR ConfigurationError: The DNS query name does not exist: _mongodb._tcp.cluster0.0r8l7nq.mong"
-    },
-    "mongodb://localhost:27017/": {
-      "name": "db_mongo",
-      "cat": "db",
-      "check": true,
-      "repo": "yashab-cyber/lewis",
+      "repo": "miroshar-success/swimming-school-management",
       "path": ".env",
       "detail": "ERR ServerSelectionTimeoutError: localhost:27017: [Errno 111] Connection refused (configured timeouts: "
-    },
-    "mongodb://username:password@localhost:27017/mydatabase": {
-      "name": "db_mongo",
-      "cat": "db",
-      "check": true,
-      "repo": "kubecub/github-label-syncer",
-      "path": ".env",
-      "detail": "ERR ServerSelectionTimeoutError: localhost:27017: [Errno 111] Connection refused (configured timeouts: "
-    },
-    "postgresql://postgres:KerbauTempur00_@152.67.104.178:5441/paraphrase_db": {
-      "name": "db_postgres",
-      "cat": "db",
-      "check": true,
-      "repo": "if-unismuh/plagicheck",
-      "path": ".env",
-      "detail": "ERR OperationalError: connection to server at \"152.67.104.178\", port 5441 failed: timeout ex"
     }
   }
 }
