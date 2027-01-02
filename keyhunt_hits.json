@@ -1,8 +1,416 @@
 {
-  "crypto": {},
+  "crypto": {
+    "4zvwRjXUKGfvwnParsHAS3HuSVzV5cA4McphgmoCtajS": {
+      "chain": "solana",
+      "balance": 0.00053741,
+      "note": "",
+      "kind": "hex",
+      "secret": "0000000000000000000000000000000000000000000000000000000000000000",
+      "repo": "MTES-MCT/dialog",
+      "path": ".env",
+      "index": 0,
+      "is_new": true,
+      "idle_days": 1.3008598448556883,
+      "abandoned": false
+    }
+  },
   "swept": {},
   "db": {},
   "aws": {},
-  "api": {},
-  "detected": {}
+  "api": {
+    "https://007c463bad354a5baf9a11d8e9d7c8a6@o501223.ingest.sentry.io/5981296": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "SilenceLeo/snowb-bmf",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://9e1a03b795c546e2b62e00cbff7292c3@o31372.ingest.sentry.io/6541746": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "arnellebalane/simple-todo",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://f8faa14c4cf44855ba720660c3d8d370@o961651.ingest.sentry.io/5911535": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "cloudknit-io/cloudknit",
+      "path": "web/.env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://4fc49257209c0b115fd4b5385e76f93b@o4506471371046912.ingest.sentry.io/4506471377666048": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "kaiyuanshe/kaiyuanshe.github.io",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://f7217ade756d4cd2920f66c52869110b@o573218.ingest.sentry.io/5723511": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "mikhael28/paretOS",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://64ae7e3a77d44b5099e72139049a92e0@o536196.ingest.sentry.io/5654714": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "aI-lab-glider/nurse-scheduling-frontend",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://a81af08ff85042f3ae314e6c685853a3@o448595.ingest.sentry.io/5430181": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "thecartercenter/nemo",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://a3c62e400b8748b5a8d007150e2f38b7@o1037921.ingest.sentry.io/4504255148851200": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "jediswaplabs/jediswap-v2-interface",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "AIzaSyD2b6pGpKgvK1S5Cs1Li5pxoKhxukJnq1k": {
+      "name": "google",
+      "cat": "api",
+      "check": true,
+      "repo": "shigurenimo/flitz",
+      "path": ".env",
+      "detail": "OK ok"
+    },
+    "https://a7a6a0d6ec504991a54e0566a386eec1@o1264579.ingest.sentry.io/4505358806417408": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "otaldonuness/meupetminhavida-front",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://b693e785a5decfdf30a376c5f3837e95@o371117.ingest.sentry.io/4505657708249088": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "Coronasafe/metabase_manager",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://611cec9f87794aaeb94930f334ebc338@o571144.ingest.sentry.io/6223543": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "shigurenimo/flitz",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://fcc60a444b632bd624278fbca8e67f93@o4506603927830528.ingest.sentry.io/4506603931303936": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "psfpro/billie",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "https://5126328705834a3898587b80e6046847@o556458.ingest.sentry.io/6374969": {
+      "name": "sentry",
+      "cat": "api",
+      "check": true,
+      "repo": "rwscarb/pdx-shootings",
+      "path": ".env",
+      "detail": "OK event prijat\u00fd"
+    },
+    "pk.eyJ1IjoicndzY2FyYiIsImEiOiJjbDIxMWhmMngxMXRoM2NvM2QwNmZodXA4In0": {
+      "name": "mapbox",
+      "cat": "api",
+      "check": true,
+      "repo": "rwscarb/pdx-shootings",
+      "path": ".env",
+      "detail": "OK ok"
+    }
+  },
+  "detected": {
+    "postgresql://postgres:postgres@db:5432/my_database": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "asacristani/fastapi-rocket-boilerplate",
+      "path": ".env",
+      "detail": "ERR OperationalError: could not translate host name \"db\" to address: Temporary failure in na"
+    },
+    "redis://localhost": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "pgrimaud/ratp-api-rest",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error 111 connecting to localhost:6379. Connection refused."
+    },
+    "redis://localhost:6379": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "hyperoslo/hyper-alerts",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error 111 connecting to localhost:6379. Connection refused."
+    },
+    "postgresql://db_user:db_password@127.0.0.1:5432/db_name?serverVersion=11&charset=utf8": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "tgalopin/enpremiereligne.fr",
+      "path": ".env",
+      "detail": "ERR ProgrammingError: invalid dsn: invalid URI query parameter: \"serverVersion\"\n"
+    },
+    "postgresql://main:main@127.0.0.1:5432/main?serverVersion=12&charset=utf8": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "tgalopin/enpremiereligne.fr",
+      "path": ".env",
+      "detail": "ERR ProgrammingError: invalid dsn: invalid URI query parameter: \"serverVersion\"\n"
+    },
+    "redis://sessions:6379/0": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "stfalcon/fwdays",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error -3 connecting to sessions:6379. Temporary failure in name resolu"
+    },
+    "postgresql://localhost/{{APP_SLUG": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "hartleybrody/flask-boilerplate",
+      "path": ".env",
+      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
+    },
+    "postgresql://localhost/{{APP_SLUG}}_test": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "hartleybrody/flask-boilerplate",
+      "path": ".env",
+      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
+    },
+    "redis://127.0.0.1:6379": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "hartleybrody/flask-boilerplate",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error 111 connecting to 127.0.0.1:6379. Connection refused."
+    },
+    "redis://localhost:6379/messages": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "dis-moi/backend",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error 111 connecting to localhost:6379. Connection refused."
+    },
+    "postgresql://{env.DB_USER}:{env.DB_PASSWORD}@{env.DB_HOST}:{env.DB_PORT}/{env.DB_DATABASE": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "Meeovi/Collaborrate",
+      "path": ".env",
+      "detail": "ERR OperationalError: invalid integer value \"{env.DB_PORT}\" for connection option \"port\"\n"
+    },
+    "redis://stopunaises_redis:6379": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "MTES-MCT/stop-punaises",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error -3 connecting to stopunaises_redis:6379. Temporary failure in na"
+    },
+    "postgresql://peon:peon@postgres:5432/peon?serverVersion=13&charset=utf8": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "peon-dev/peon",
+      "path": ".env",
+      "detail": "ERR ProgrammingError: invalid dsn: invalid URI query parameter: \"serverVersion\"\n"
+    },
+    "postgresql://postgres:postgres@localhost:5432/metabase_manager?schema=public": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "Coronasafe/metabase_manager",
+      "path": ".env",
+      "detail": "ERR ProgrammingError: invalid dsn: invalid URI query parameter: \"schema\"\n"
+    },
+    "mysql://lmem:meml@dismoi-backend-devdb:3306/kraftbackenddev?serverVersion=mariadb-10.2.25": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "dis-moi/backend",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on 'dismoi-backend-devdb' ([Errn"
+    },
+    "mysql://db_user:db_password@127.0.0.1:3306/slub": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "SamirBoulil/slub",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on '127.0.0.1' ([Errno 111] Conn"
+    },
+    "mysql://stopunaises:stopunaises@stopunaises_mysql:3308/stopunaises_db?charset=utf8": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "MTES-MCT/stop-punaises",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on 'stopunaises_mysql' ([Errno -"
+    },
+    "mysql://db_user:db_password@127.0.0.1:3306/db_name?serverVersion=5.7": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "slovensko-help/data-korona",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on '127.0.0.1' ([Errno 111] Conn"
+    },
+    "postgres://postgres:postgres@localhost:5432/fbstats": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "bhandariroshan/personalitytest",
+      "path": ".env",
+      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
+    },
+    "postgresql://postgres@localhost:5432/default": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "shigurenimo/flitz",
+      "path": ".env",
+      "detail": "ERR OperationalError: connection to server at \"localhost\" (::1), port 5432 failed: Connectio"
+    },
+    "postgresql://app:!ChangeMe!@127.0.0.1:5432/app?serverVersion=14&charset=utf8": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "vidya-gaem-awards/vidya-gaem-awards",
+      "path": ".env",
+      "detail": "ERR ProgrammingError: invalid dsn: invalid URI query parameter: \"serverVersion\"\n"
+    },
+    "mysql://app:!ChangeMe!@127.0.0.1:3306/app?serverVersion=8&charset=utf8mb4": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "vidya-gaem-awards/vidya-gaem-awards",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on '127.0.0.1' ([Errno 111] Conn"
+    },
+    "postgresql://app:pass@database:5432/app?serverVersion=14&charset=utf8": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "psfpro/billie",
+      "path": ".env",
+      "detail": "ERR ProgrammingError: invalid dsn: invalid URI query parameter: \"serverVersion\"\n"
+    },
+    "mysql://app:pass@127.0.0.1:3306/app?serverVersion=8&charset=utf8mb4": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "psfpro/billie",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on '127.0.0.1' ([Errno 111] Conn"
+    },
+    "postgresql://dialog:dialog@database:5432/dialog": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "MTES-MCT/dialog",
+      "path": ".env",
+      "detail": "ERR OperationalError: could not translate host name \"database\" to address: Temporary failure"
+    },
+    "postgresql://dialog:dialog@database:5432/dialog_bdtopo": {
+      "name": "db_postgres",
+      "cat": "db",
+      "check": true,
+      "repo": "MTES-MCT/dialog",
+      "path": ".env",
+      "detail": "ERR OperationalError: could not translate host name \"database\" to address: Temporary failure"
+    },
+    "redis://redis:6379": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "MTES-MCT/dialog",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error -3 connecting to redis:6379. Temporary failure in name resolutio"
+    },
+    "redis://redis:6379/0": {
+      "name": "db_redis",
+      "cat": "db",
+      "check": true,
+      "repo": "wikifactory/import-export",
+      "path": ".env",
+      "detail": "ERR ConnectionError: Error -3 connecting to redis:6379. Temporary failure in name resolutio"
+    },
+    "mysql://root:root@localhost:3306/tle?serverVersion=8": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "ivanstan/tle-api",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on 'localhost' ([Errno 111] Conn"
+    },
+    "mysql://root:hoplin1234!@localhost:3306/judge?schema=public": {
+      "name": "db_mysql",
+      "cat": "db",
+      "check": true,
+      "repo": "J-Hoplin/Online-Judge-System",
+      "path": ".env",
+      "detail": "ERR OperationalError: (2003, \"Can't connect to MySQL server on 'localhost' ([Errno 111] Conn"
+    },
+    "mongodb://localhost/hyper-alerts-development": {
+      "name": "db_mongo",
+      "cat": "db",
+      "check": true,
+      "repo": "hyperoslo/hyper-alerts",
+      "path": ".env",
+      "detail": "ERR ServerSelectionTimeoutError: localhost:27017: [Errno 111] Connection refused (configured timeouts: "
+    },
+    "mongodb://mongodb:27017": {
+      "name": "db_mongo",
+      "cat": "db",
+      "check": true,
+      "repo": "openfoodfacts/robotoff",
+      "path": ".env",
+      "detail": "ERR ServerSelectionTimeoutError: mongodb:27017: [Errno -3] Temporary failure in name resolution (config"
+    },
+    "mongodb://localhost:27017/instajs": {
+      "name": "db_mongo",
+      "cat": "db",
+      "check": true,
+      "repo": "kaykyr/insta.js",
+      "path": ".env",
+      "detail": "ERR ServerSelectionTimeoutError: localhost:27017: [Errno 111] Connection refused (configured timeouts: "
+    },
+    "mongodb://mongodb.po_default:27017": {
+      "name": "db_mongo",
+      "cat": "db",
+      "check": true,
+      "repo": "openfoodfacts/robotoff",
+      "path": ".env",
+      "detail": "ERR ServerSelectionTimeoutError: mongodb.po_default:27017: [Errno -2] Name or service not known (config"
+    }
+  }
 }
